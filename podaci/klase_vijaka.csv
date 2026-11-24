@@ -1,0 +1,6 @@
+﻿klasa_vijka;d_min_mm;d_max_mm;Rm_nom_MPa;Rm_min_MPa;granica_nom_MPa;tip_granice_nom;ReL_min_MPa;Rp02_min_MPa;Rpf_min_informativno_MPa;Sp_MPa;R_proracun_MPa;tip_R_proracun
+5.6;8;16;500;500;300;ReL;300;;;280;300;ReL_min
+5.8;8;16;500;520;400;Rpf;;;420;380;380;Sp
+8.8;8;16;800;800;640;Rp02;;640;;580;640;Rp02_min
+10.9;8;16;1000;1040;900;Rp02;;940;;830;940;Rp02_min
+12.9;8;16;1200;1220;1080;Rp02;;1100;;970;1100;Rp02_min
